@@ -10,7 +10,7 @@ june 10, 2024. 💥🪞/💥🔥
 <div align="center">
 <details>
  <summary>extend</summary>
- you probably either find me through my social medias or ponytown, welcome i guess. i prefer getting called 'nere' 
+ you probably either find me through my social medias or ponytown, welcome i guess. i would prefer to go by  'nere' more than other nicknames but doesn't mean that you can't use them on me :-) 
     <p align="center">
   i usually sits at docks or bakery with my friend it depends on my mood
   i go off-tab most of the time, playing games, drawing or whatever. i'm easily to gave up on something and easily to hyperfixation on something for weeks before dropping the interest such as artworks, games, study or anything, i get bored easily except friendships though i do value it alot.
